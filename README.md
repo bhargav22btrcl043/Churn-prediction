@@ -20,8 +20,8 @@ cd insurance-churn-system
 pip install -r requirements.txt
 
 # Place your files in data/
-# - train.csv
-# - test.csv
+# - Train.csv
+# - Test.csv
 # - sample_submission.csv
 
 # Train model
